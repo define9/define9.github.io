@@ -1,6 +1,6 @@
-# Vellum 主题。Zola 会自动补 themes/ 前缀，所以这里写 vellum 而不是 themes/vellum。
-# 更新主题：git submodule update --remote themes/vellum && git add themes/vellum
-theme = "vellum"
+# Patchbay 主题。Zola 会自动补 themes/ 前缀，所以这里写 patchbay 而不是 themes/patchbay。
+# 更新主题：git submodule update --remote themes/patchbay && git add themes/patchbay
+theme = "patchbay"
 
 base_url = "https://define9.github.io"
 title = "define9 notes"
